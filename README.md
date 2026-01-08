@@ -22,3 +22,5 @@
   GitHub Pages - платформа для деплою прев'ю;
   Figma - макет дизайну.
 
+
+https://extymandriy.github.io/bike/
